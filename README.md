@@ -53,4 +53,4 @@ Settings → Pages → Branch: `main` / `/ (root)`
 - Community plugins: https://obsidian.md/plugins?id=table-csv
 - Plugin repo: https://github.com/crossbeat461-a11y/table-csv
 - K-Tech Lab: https://k-techlab.com/
-- Buy Me a Coffee: https://buymeacoffee.com/k_tech_studio
+- Buy Me a Coffee: https://buymeacoffee.com/k_tech_lab
